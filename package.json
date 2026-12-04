@@ -1,0 +1,11 @@
+{
+  "name": "undervisited-radar-01",
+  "version": "1.0.0",
+  "description": "Undervisited Radar: rank the Roblox games under 25k visits most likely to pass 100k visits in the next 30 days.",
+  "type": "module",
+  "license": "MIT",
+  "main": "main.ts",
+  "engines": {
+    "node": ">=22"
+  }
+}
